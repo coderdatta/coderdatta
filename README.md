@@ -1,4 +1,4 @@
-# Hi there, I'm Paruchuru Lakshmana Datta 👋
+# Hi there, I'm Lakshmana Datta 👋
 
 I'm a startup founder (**Synapse.ai**) and an AI-native developer focusing on rapid prototyping, agentic workflows, and modern software architectures. 
 
